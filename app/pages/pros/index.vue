@@ -36,7 +36,7 @@ import { ChevronRight } from 'lucide-vue-next'
               </h3>
               <p class="text-slate-600 text-sm">Prise en charge immédiate des traumatismes et hémorragies sévères.</p>
             </div>
-            <a href="#" class="mt-6 flex items-center justify-between text-blue-700 font-semibold group-hover:text-blue-900 mt-auto">
+            <a href="https://www.orpha.net/pdfs/data/patho/Emg/Int/fr/Hemophilie_FR_fr_EMG_ORPHA448.pdf" class="mt-6 flex items-center justify-between text-blue-700 font-semibold group-hover:text-blue-900 mt-auto">
               Consulter le PDF
               <ChevronRight class="w-5 h-5" />
             </a>
@@ -50,7 +50,7 @@ import { ChevronRight } from 'lucide-vue-next'
               </h3>
               <p class="text-slate-600 text-sm">Outils d'ajustement des doses de facteurs de coagulation (VIII et IX).</p>
             </div>
-            <a href="#" class="mt-6 flex items-center justify-between text-blue-700 font-semibold group-hover:text-blue-900 mt-auto">
+            <a href="https://www.wapps-hemo.org/" class="mt-6 flex items-center justify-between text-blue-700 font-semibold group-hover:text-blue-900 mt-auto">
               Accéder à l'outil
               <ChevronRight class="w-5 h-5" />
             </a>
@@ -64,7 +64,7 @@ import { ChevronRight } from 'lucide-vue-next'
               </h3>
               <p class="text-slate-600 text-sm">Recommandations pré- et post-opératoires pour les interventions programmées.</p>
             </div>
-            <a href="#" class="mt-6 flex items-center justify-between text-blue-700 font-semibold group-hover:text-blue-900 mt-auto">
+            <a href="https://www.has-sante.fr/upload/docs/application/pdf/2023-06/pnds_hemophilie_2023.pdf" class="mt-6 flex items-center justify-between text-blue-700 font-semibold group-hover:text-blue-900 mt-auto">
               Consulter le PDF
               <ChevronRight class="w-5 h-5" />
             </a>
@@ -78,7 +78,7 @@ import { ChevronRight } from 'lucide-vue-next'
               </h3>
               <p class="text-slate-600 text-sm">Centres Régionaux de Traitement des Hémophiles en France.</p>
             </div>
-            <a href="#" class="mt-6 flex items-center justify-between text-blue-700 font-semibold group-hover:text-blue-900 mt-auto">
+            <a href="https://mhemo.fr/parcours-patients/trouver-un-centre/" class="mt-6 flex items-center justify-between text-blue-700 font-semibold group-hover:text-blue-900 mt-auto">
               Voir l'annuaire
               <ChevronRight class="w-5 h-5" />
             </a>

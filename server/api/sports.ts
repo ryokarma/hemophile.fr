@@ -699,6 +699,356 @@ export default defineEventHandler(() => {
             category: 'Bien-être',
             recommendation: 'Vert',
             description: 'L\'utilisation d\'épées ou d\'éventails dans cette pratique lente renforce les muscles profonds de manière très sûre et poétique.'
+        },
+        {
+            id: 101,
+            name: 'Marche aquatique (Longe-côte)',
+            category: 'Aquatique',
+            recommendation: 'Vert',
+            description: 'La résistance de l\'eau permet un excellent renforcement musculaire sans aucun choc pour les articulations. Fortement recommandé.'
+        },
+        {
+            id: 102,
+            name: 'Qigong (Chi Kung)',
+            category: 'Bien-être',
+            recommendation: 'Vert',
+            description: 'Gymnastique traditionnelle chinoise basée sur la lenteur et la respiration. Zéro impact, parfait pour la souplesse et l\'équilibre.'
+        },
+        {
+            id: 103,
+            name: 'Tir sportif (Pistolet / Carabine)',
+            category: 'Précision',
+            recommendation: 'Vert',
+            description: 'Aucune contrainte physique ou articulaire majeure, si ce n\'est le maintien de la posture. Totalement sûr.'
+        },
+        {
+            id: 104,
+            name: 'Jujitsu brésilien (BJJ) / Grappling',
+            category: 'Combat',
+            recommendation: 'Rouge',
+            description: 'Combat au sol basé sur des clés articulaires (bras, genoux, chevilles) et des étranglements. Risque d\'hémarthrose quasi certain.'
+        },
+        {
+            id: 105,
+            name: 'Parkour / Freerun',
+            category: 'Acrobatique',
+            recommendation: 'Rouge',
+            description: 'Sauts dans le vide et réceptions violentes sur des surfaces dures (béton). Impact destructeur pour le cartilage et les os. À proscrire.'
+        },
+        {
+            id: 106,
+            name: 'Escalade de bloc (Bouldering)',
+            category: 'Plein air / Indoor',
+            recommendation: 'Rouge',
+            description: 'Contrairement à l\'escalade encordée, le bloc implique des chutes fréquentes sur les tapis, créant une forte compression des genoux et chevilles.'
+        },
+        {
+            id: 107,
+            name: 'Football américain / Rugby à XIII',
+            category: 'Sport collectif',
+            recommendation: 'Rouge',
+            description: 'Impacts de très haute intensité, plaquages violents et écrasements. Les risques de traumatismes internes sont extrêmes.'
+        },
+        {
+            id: 108,
+            name: 'Danses de salon / Tango',
+            category: 'Artistique',
+            recommendation: 'Vert',
+            description: 'Mouvements fluides, glissés et contrôlés. Améliore la proprioception et la posture sans chocs articulaires.'
+        },
+        {
+            id: 109,
+            name: 'Breakdance / Hip-hop',
+            category: 'Artistique',
+            recommendation: 'Rouge',
+            description: 'Rotations sur la tête, chutes volontaires (drops) et hyper-sollicitation des poignets et des épaules. Risque d\'hématomes très élevé.'
+        },
+        {
+            id: 110,
+            name: 'Danse classique',
+            category: 'Artistique',
+            recommendation: 'Orange',
+            description: 'Micro-traumatismes fréquents aux pieds/chevilles et tensions extrêmes sur les tendons. Nécessite une excellente prophylaxie.'
+        },
+        {
+            id: 111,
+            name: 'Step / Aérobic',
+            category: 'Cardio',
+            recommendation: 'Orange',
+            description: 'Excellente dépense énergétique, mais les montées/descentes et sauts répétés sur le step peuvent fragiliser les genoux à la longue.'
+        },
+        {
+            id: 112,
+            name: 'Fitball (Gym avec gros ballon)',
+            category: 'Bien-être',
+            recommendation: 'Vert',
+            description: 'Travail de gainage profond en instabilité mais sur une surface très molle. Sécuritaire et excellent pour le dos.'
+        },
+        {
+            id: 113,
+            name: 'Street workout (Calisthenics)',
+            category: 'Force',
+            recommendation: 'Orange',
+            description: 'Utilisation du poids de corps (tractions, dips). Pas d\'impacts, mais des tensions colossales sur les tendons et les coudes/épaules.'
+        },
+        {
+            id: 114,
+            name: 'Nage avec palmes',
+            category: 'Aquatique',
+            recommendation: 'Vert',
+            description: 'Mouvement fluide et continu qui renforce puissamment les jambes tout en préservant entièrement les articulations.'
+        },
+        {
+            id: 115,
+            name: 'Apnée (Freediving)',
+            category: 'Aquatique',
+            recommendation: 'Orange',
+            description: 'Pas de chocs, mais les variations de pression nécessitent un avis hématologique et ORL préalable strict.'
+        },
+        {
+            id: 116,
+            name: 'Motomarine (Jet-ski)',
+            category: 'Nautique',
+            recommendation: 'Orange',
+            description: 'Les rebonds violents sur les vagues transmettent des chocs directement dans la colonne vertébrale et les genoux.'
+        },
+        {
+            id: 117,
+            name: 'Char à voile',
+            category: 'Plein air',
+            recommendation: 'Orange',
+            description: 'Sensation de vitesse agréable, mais les vibrations sur le sable dur et le risque de basculement imposent de porter un casque.'
+        },
+        {
+            id: 118,
+            name: 'ULM / Planeur (Vol à voile)',
+            category: 'Aérien',
+            recommendation: 'Vert',
+            description: 'Activité de pilotage assise, sans aucun impact physique. Parfaitement compatible avec l\'hémophilie.'
+        },
+        {
+            id: 119,
+            name: 'Deltaplane',
+            category: 'Aérien',
+            recommendation: 'Orange',
+            description: 'Le vol est calme, mais la phase d\'atterrissage nécessite d\'absorber l\'impact avec les jambes, ce qui sollicite les genoux.'
+        },
+        {
+            id: 120,
+            name: 'Bodyboard',
+            category: 'Nautique',
+            recommendation: 'Orange',
+            description: 'Moins risqué que le surf car pratiqué allongé, mais l\'impact des vagues (surtout dans les rouleaux près du bord) peut être rude.'
+        },
+        {
+            id: 121,
+            name: 'Skimboard',
+            category: 'Glisse',
+            recommendation: 'Rouge',
+            description: 'Lancer sa planche sur une fine pellicule d\'eau et sauter dessus : le risque de glissade incontrôlée et de grand écart brutal est trop fort.'
+        },
+        {
+            id: 122,
+            name: 'Cricket',
+            category: 'Sport collectif',
+            recommendation: 'Orange',
+            description: 'Sprints soudains et risque d\'impact avec une balle très dure. Port de protections rigides indispensable (jambières, casque).'
+        },
+        {
+            id: 123,
+            name: 'Croquet',
+            category: 'Précision',
+            recommendation: 'Vert',
+            description: 'Jeu de plein air très tranquille favorisant une marche lente. Aucun risque identifié.'
+        },
+        {
+            id: 124,
+            name: 'Crosse (Lacrosse)',
+            category: 'Sport collectif',
+            recommendation: 'Rouge',
+            description: 'Sport de contact très rapide. Les coups de crosse sur les bras et les mises en échec sont fréquents et dangereux.'
+        },
+        {
+            id: 125,
+            name: 'Balle au prisonnier (Dodgeball)',
+            category: 'Sport collectif',
+            recommendation: 'Orange',
+            description: 'Changements de direction fulgurants pour esquiver (risque d\'entorse) et impacts des balles pouvant causer des ecchymoses.'
+        },
+        {
+            id: 126,
+            name: 'Pêche sportive',
+            category: 'Plein air',
+            recommendation: 'Vert',
+            description: 'Activité relaxante. Seule précaution : attention aux glissades sur les rochers humides en bord de rivière.'
+        },
+        {
+            id: 127,
+            name: 'Polo à vélo',
+            category: 'Équipe / Mécanique',
+            recommendation: 'Rouge',
+            description: 'Risque de chutes à vélo combiné aux coups de maillet et aux collisions entre joueurs. Fort risque traumatique.'
+        },
+        {
+            id: 128,
+            name: 'Kendo',
+            category: 'Combat',
+            recommendation: 'Rouge',
+            description: 'Même avec une armure, la violence des frappes répétées avec le sabre en bambou (shinai) peut causer des hématomes profonds.'
+        },
+        {
+            id: 129,
+            name: 'Floorball',
+            category: 'Sport collectif',
+            recommendation: 'Orange',
+            description: 'Alternative en salle au hockey sur glace (sans patins). Moins de contacts, mais les arrêts brusques pèsent sur les chevilles.'
+        },
+        {
+            id: 130,
+            name: 'Rink hockey (Hockey en patins à roulettes)',
+            category: 'Sport collectif',
+            recommendation: 'Rouge',
+            description: 'Vitesse élevée, chutes fréquentes sur un sol dur (parquet/béton) et tirs puissants. Trop traumatisant pour les articulations.'
+        },
+        {
+            id: 131,
+            name: 'Kayak-polo',
+            category: 'Nautique',
+            recommendation: 'Orange',
+            description: 'Sollicite fortement le tronc et les épaules. Risque de collisions entre les embarcations et de coups de pagaie accidentels.'
+        },
+        {
+            id: 132,
+            name: 'Plongeon de haut vol (Cliff diving)',
+            category: 'Extrême',
+            recommendation: 'Rouge',
+            description: 'L\'impact à la surface de l\'eau depuis une grande hauteur équivaut à percuter un mur. Décélération mortelle pour les articulations.'
+        },
+        {
+            id: 133,
+            name: 'Alpinisme sur glace (Cascade de glace)',
+            category: 'Plein air',
+            recommendation: 'Rouge',
+            description: 'Chutes de blocs de glace, froid extrême (ralentit la coagulation) et frappes violentes des piolets générant des vibrations intenses.'
+        },
+        {
+            id: 134,
+            name: 'Lancer de hache (Loisir)',
+            category: 'Précision',
+            recommendation: 'Orange',
+            description: 'Pas d\'impact, mais le mouvement explosif et répété peut déclencher des saignements musculaires ou articulaires à l\'épaule/coude.'
+        },
+        {
+            id: 135,
+            name: 'Sepak Takraw',
+            category: 'Acrobatique / Équipe',
+            recommendation: 'Rouge',
+            description: 'Volleyball au pied requérant des acrobaties extrêmes (retournés, grands écarts en l\'air). Impact désastreux à la réception.'
+        },
+        {
+            id: 136,
+            name: 'Pelote basque',
+            category: 'Raquette / Main nue',
+            recommendation: 'Orange',
+            description: 'Changements d\'appuis très violents. À main nue, les frappes répétés peuvent créer des hématomes sévères aux paumes.'
+        },
+        {
+            id: 137,
+            name: 'Balle au tambourin',
+            category: 'Sport collectif',
+            recommendation: 'Orange',
+            description: 'Sprints secs et frappes puissantes. Risque de lésions tendineuses ou musculaires à l\'avant-bras en cas de mauvaise technique.'
+        },
+        {
+            id: 138,
+            name: 'Twirling bâton',
+            category: 'Artistique',
+            recommendation: 'Vert',
+            description: 'Activité combinant danse, gymnastique douce et maniement de bâton. Faible risque (attention aux doigts lors des lancers ratés).'
+        },
+        {
+            id: 139,
+            name: 'Claquettes (Tap dance)',
+            category: 'Artistique',
+            recommendation: 'Orange',
+            description: 'Les frappes répétées des pieds au sol créent des ondes de choc (micro-traumatismes) qui remontent dans les chevilles et les genoux.'
+        },
+        {
+            id: 140,
+            name: 'Gymnastique sur trampoline (Mini-tramp)',
+            category: 'Acrobatique',
+            recommendation: 'Rouge',
+            description: 'Les compressions articulaires au moment de la phase de rebond sont trop fortes, tout comme le risque de mauvaise réception.'
+        },
+        {
+            id: 141,
+            name: 'Danse contemporaine / Modern Jazz',
+            category: 'Artistique',
+            recommendation: 'Orange',
+            description: 'Beaucoup de passages au sol (floorwork) qui peuvent causer des hématomes aux genoux. Le port de genouillères souples est recommandé.'
+        },
+        {
+            id: 142,
+            name: 'Paddle tennis',
+            category: 'Raquette',
+            recommendation: 'Orange',
+            description: 'Plus petit que le tennis mais avec des arrêts/reprises très explosifs. Les articulations des membres inférieurs sont très sollicitées.'
+        },
+        {
+            id: 143,
+            name: 'Bungee fitness',
+            category: 'Cardio',
+            recommendation: 'Orange',
+            description: 'Le harnais élastique allège le poids, mais les sauts et les réceptions asymétriques demandent une bonne proprioception pour éviter les torsions.'
+        },
+        {
+            id: 144,
+            name: 'Snowboard',
+            category: 'Hiver',
+            recommendation: 'Orange',
+            description: 'Nombreuses chutes sur les genoux, les poignets ou le coccyx. Port de protections (casque, protège-poignets, short rembourré) obligatoire.'
+        },
+        {
+            id: 145,
+            name: 'BMX (Course sur piste / Race)',
+            category: 'Mécanique',
+            recommendation: 'Rouge',
+            description: 'Sprints hyper-explosifs et sauts de bosses avec un énorme risque d\'enchevêtrement entre vélos et de lourdes chutes.'
+        },
+        {
+            id: 146,
+            name: 'VTT (Cross-country)',
+            category: 'Plein air',
+            recommendation: 'Orange',
+            description: 'Moins extrême que la descente, mais l\'effort cardio est intense et le risque de chute sur terrain irrégulier nécessite un bon équipement.'
+        },
+        {
+            id: 147,
+            name: 'Polo aquatique (Water-polo) - Version Loisir',
+            category: 'Aquatique',
+            recommendation: 'Orange',
+            description: 'Si pratiqué strictement sans contact (entre amis), l\'eau amortit les mouvements. Mais en club, cela reste déconseillé (Rouge).'
+        },
+        {
+            id: 148,
+            name: 'Hurling',
+            category: 'Sport collectif',
+            recommendation: 'Rouge',
+            description: 'Sport irlandais avec crosse, considéré comme le plus rapide sur gazon. Chocs extrêmement violents et blessures fréquentes.'
+        },
+        {
+            id: 149,
+            name: 'Kitebuggy (Char à cerf-volant)',
+            category: 'Plein air',
+            recommendation: 'Orange',
+            description: 'Assis dans un chariot tracté par l\'aile. Les secousses et les éjections inattendues (rafales) peuvent provoquer des hématomes.'
+        },
+        {
+            id: 150,
+            name: 'Golf sur neige (Snow golf)',
+            category: 'Hiver',
+            recommendation: 'Vert',
+            description: 'Activité très ludique et sûre. La neige amortit les pas, et la marche douce est excellente pour l\'oxygénation des muscles.'
         }
     ]
 })

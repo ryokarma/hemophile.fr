@@ -24,6 +24,7 @@
 - API News créée et intégrée sur l'accueil et les ressources.
 - SEO et Analytics configurés, application prête pour la production.
 - Session 8 : Enrichissement du contenu médical (Comprendre, École, Voyages).
+- Session 9 : Ajout d'une barre de recherche et de filtres réactifs sur l'annuaire des sports.
 
 ## Prochaines Étapes
-- Session 9 : Préparation et Déploiement sur VPS OVH (Debian/NGINX).
+- Session 10 : Préparation et Déploiement sur VPS OVH (Debian/NGINX).

@@ -1,4 +1,7 @@
 <script setup lang="ts">
+import { ref, computed } from 'vue'
+import { Search } from 'lucide-vue-next'
+
 interface Sport {
   id: number;
   name: string;
@@ -8,6 +11,26 @@ interface Sport {
 }
 
 const { data: sports } = await useFetch<Sport[]>('/api/sports')
+
+const searchQuery = ref('')
+const selectedRecommendation = ref('')
+const selectedCategory = ref('')
+
+const categories = computed(() => {
+  if (!sports.value) return []
+  const cats = sports.value.map(s => s.category)
+  return [...new Set(cats)].sort()
+})
+
+const filteredSports = computed(() => {
+  if (!sports.value) return []
+  return sports.value.filter((sport) => {
+    const matchSearch = sport.name.toLowerCase().includes(searchQuery.value.toLowerCase())
+    const matchRecommendation = selectedRecommendation.value === '' || sport.recommendation === selectedRecommendation.value
+    const matchCategory = selectedCategory.value === '' || sport.category === selectedCategory.value
+    return matchSearch && matchRecommendation && matchCategory
+  })
+})
 
 const getBadgeClass = (recommendation: string) => {
   switch (recommendation) {
@@ -34,26 +57,65 @@ const getBadgeClass = (recommendation: string) => {
       </p>
     </div>
 
-    <div v-if="sports && sports.length" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
-      <div 
-        v-for="sport in sports" 
-        :key="sport.id" 
-        class="bg-white border border-slate-200 rounded-3xl p-6 shadow-sm hover:shadow-xl hover:border-blue-200 transition-all duration-300 flex flex-col"
+    <!-- Interface de filtrage -->
+    <div class="bg-slate-50 p-6 rounded-3xl mb-8 flex flex-col md:flex-row gap-4 items-center border border-slate-200 shadow-sm">
+      <div class="relative w-full md:w-1/3">
+        <Search class="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 w-5 h-5" />
+        <input 
+          v-model="searchQuery" 
+          type="text" 
+          placeholder="Rechercher par nom..." 
+          class="w-full pl-10 pr-4 py-2 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500 text-slate-800"
+        />
+      </div>
+      <select 
+        v-model="selectedRecommendation" 
+        class="w-full md:w-1/3 px-4 py-2 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white"
       >
-        <div class="flex items-start justify-between mb-4 gap-4">
-          <div>
-            <h2 class="text-xl font-bold text-slate-900">{{ sport.name }}</h2>
-            <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider block mt-1">
-              {{ sport.category }}
+        <option value="">Toutes recommandations</option>
+        <option value="Vert">Vert</option>
+        <option value="Orange">Orange</option>
+        <option value="Rouge">Rouge</option>
+      </select>
+      <select 
+        v-model="selectedCategory" 
+        class="w-full md:w-1/3 px-4 py-2 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white"
+      >
+        <option value="">Toutes catégories</option>
+        <option v-for="category in categories" :key="category" :value="category">
+          {{ category }}
+        </option>
+      </select>
+    </div>
+
+    <div v-if="sports && sports.length">
+      <div v-if="filteredSports.length > 0" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div 
+          v-for="sport in filteredSports" 
+          :key="sport.id" 
+          class="bg-white border border-slate-200 rounded-3xl p-6 shadow-sm hover:shadow-xl hover:border-blue-200 transition-all duration-300 flex flex-col"
+        >
+          <div class="flex items-start justify-between mb-4 gap-4">
+            <div>
+              <h2 class="text-xl font-bold text-slate-900">{{ sport.name }}</h2>
+              <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider block mt-1">
+                {{ sport.category }}
+              </span>
+            </div>
+            <span :class="['px-3 py-1.5 text-xs font-bold rounded-full whitespace-nowrap', getBadgeClass(sport.recommendation)]">
+              {{ sport.recommendation }}
             </span>
           </div>
-          <span :class="['px-3 py-1.5 text-xs font-bold rounded-full whitespace-nowrap', getBadgeClass(sport.recommendation)]">
-            {{ sport.recommendation }}
-          </span>
+          <p class="text-slate-600 text-sm leading-relaxed flex-grow">
+            {{ sport.description }}
+          </p>
         </div>
-        <p class="text-slate-600 text-sm leading-relaxed flex-grow">
-          {{ sport.description }}
-        </p>
+      </div>
+      <div v-else class="text-center py-16 bg-slate-50 rounded-3xl border border-slate-200 border-dashed">
+        <p class="text-lg text-slate-500">Aucun sport ne correspond à vos critères.</p>
+        <button @click="searchQuery = ''; selectedRecommendation = ''; selectedCategory = ''" class="mt-4 text-blue-600 font-semibold hover:underline">
+          Réinitialiser les filtres
+        </button>
       </div>
     </div>
     <div v-else class="text-center py-16">
